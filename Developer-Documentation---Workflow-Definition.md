@@ -8,14 +8,18 @@ Workflows should contain each of the following
 3. a node naming scheme to ensure that node names are unique
 4. a config_schema that describes the configuration information needed for the workflow
 5. create_workflow method that builds the workflow, it will take a nipype workflow and resource pool objects as inputs, the method should have the following subsections:
-   a. check configuration using schema
-   b. check if outputs exist in resource pool, if the do then we don't need to add the workflow
-   c. check if inputs exists in resource pool, if not build what you can, otherwise bail
-   d. build workflow - add functionality by iterating over the following pattern
-       1. new node
-       2. configuration parameters
-       3. connect inputs
+
+    a. check configuration using schema
+    b. check if outputs exist in resource pool, if the do then we don't need to add the workflow
+    c. check if inputs exists in resource pool, if not build what you can, otherwise bail
+    d. build workflow - add functionality by iterating over the following pattern
+
+        1. new node
+        2. configuration parameters
+        3. connect inputs
+
    e. add outputs to resource pool
+
 6. tests!
 7. documentation
 
