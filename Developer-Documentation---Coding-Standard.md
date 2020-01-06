@@ -1,1 +1,6 @@
-This document describes the coding standard for the radiome flow project.
+## Guidelines
+
+* All code should have tests.
+* All code should be _documented_.
+
+
