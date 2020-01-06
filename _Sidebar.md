@@ -1,6 +1,6 @@
 <details>
 <summary>
-Developer Documentation
+Developer Docs
 </summary>
 <p>
 
