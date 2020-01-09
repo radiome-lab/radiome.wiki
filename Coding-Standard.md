@@ -1,7 +1,7 @@
 ## Guidelines
 * All code should have tests. Pull requests that modify code should have new tests or modified existing tests to pass. 
 
-* All code should be documented. Write docstrings for all public modules, functions, classes, and methods. [PEP 257](https://www.python.org/dev/peps/pep-0257) describes good docstring conventions. 
+* All code should be documented. Write docstrings for all public modules, functions, classes, and methods. [PEP 257](https://www.python.org/dev/peps/pep-0257) and [Google Python Style Guide](http://google.github.io/styleguide/pyguide.html#38-comments-and-docstrings) describe good docstring conventions. 
 
 ## Stylistic Guidelines
 * Set up your editor to follow [PEP 8](https://www.python.org/dev/peps/pep-0008/) (remove trailing white space, no tabs, etc.). Check code with pyflakes / flake8. [Codecov](https://app.codacy.com/gh/radiome-flow/radiome/dashboard) is set up to check code quality of commits and pull requests.
