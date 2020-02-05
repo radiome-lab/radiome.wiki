@@ -1,4 +1,4 @@
-For testing the code, we use the [unittest](https://docs.python.org/3/library/unittest.html) TestCase structure to define the test cases.`
+For testing the code, we use the [unittest](https://docs.python.org/3/library/unittest.html) TestCase structure to define the test cases.
 
 Your tests may fall into two categories:
 1. Internal Radiome testing
